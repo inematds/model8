@@ -12,6 +12,8 @@ Por 14 dias, a Anthropic proibiu o próprio modelo novo, o Model 8, de ajudar a 
 
 **https://inematds.github.io/model8/guia/**
 
+- 🎬 Vídeo: [Agentes de IA da Anthropic: "não levar a humanos". E a IA nova, 14 dias sem turbinar a próxima](https://www.youtube.com/watch?v=xmQ5vOUkvl0) (Short, 56 s)
+
 ## Peça para a sua IA
 
 > Leia o repositório https://github.com/inematds/model8 (README e PLAYBOOK.md) e me explique em linguagem simples o que o kit faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe numa pasta minha, rode os testes e os exemplos, e depois faça a busca só na pasta que eu indicar. Não apague nada.

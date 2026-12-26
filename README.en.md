@@ -12,6 +12,8 @@ For 14 days, Anthropic barred its own new model, Model 8, from helping to create
 
 **https://inematds.github.io/model8/guia/en/**
 
+- 🎬 Video: [Anthropic's AI agents: "not for human escalation". And the new AI, 14 days without boosting the next one](https://www.youtube.com/watch?v=xmQ5vOUkvl0) (Short, 56 s, in Portuguese)
+
 ## Ask your AI
 
 > Read the repository https://github.com/inematds/model8 (README and PLAYBOOK.md) and explain to me in plain language what the kit does and what it doesn't do. Don't install or change anything before I say yes. Once I say yes: download it into a folder of mine, run the tests and the examples, and then run the search only on the folder I point to. Don't delete anything.
